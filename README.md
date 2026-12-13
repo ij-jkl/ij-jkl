@@ -48,12 +48,13 @@ Currently expanding my skill set into Artificial Intelligence, bridging the gap 
 
 ---
 
-## 🎓 Education & Certifications
+**Bachelor's Degree in Artificial Intelligence**  At Universidad Blas Pascal (In Progress, 2026 - 2027) 66% of coursework completed (12/18 subjects approved). The remaining 6 subjects are scheduled to be completed between February and July 2027. After completing them, only the final exams will remain before graduation.
 
-- **Bachelor's Degree in Artificial Intelligence** - Universidad Blas Pascal *(In Progress, 2026 - 2027)* 66% of coursework completed (12/18 subjects) | 33% of final exams passed (6/18).
-- **Software Development Degree** - Quality ISAD *(Graduated, GPA: 9.31/10)*
-- **Backend Java Specialization** - Globant University 
-- **Google Cloud Computing Foundations** - Google Cloud 
+**Software Development Degree** - Quality ISAD (Graduated, GPA: 9.31/10)
+
+**Backend Java Specialization** - Globant University
+
+**Google Cloud Computing Foundations** - Google Cloud 
 
 ---
 
